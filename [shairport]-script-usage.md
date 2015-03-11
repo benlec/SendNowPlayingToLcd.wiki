@@ -20,8 +20,8 @@ It's the name you see here on your source device
 
 You need to change/add these two lines
 
-`METADIR=**/home/pi/Airplay/shairport/metadata** #NOWPLAYINGTOLCD`
+`METADIR=/home/pi/Airplay/shairport/metadata #NOWPLAYINGTOLCD`
 
-`DAEMON_ARGS="--daemon --pidfile $PIDFILE --log $LOGFILE **--meta-dir=$METADIR**" #NOWPLAYINGTOLCD`
+`DAEMON_ARGS="--daemon --pidfile $PIDFILE --log $LOGFILE --meta-dir=$METADIR" #NOWPLAYINGTOLCD`
 
 
