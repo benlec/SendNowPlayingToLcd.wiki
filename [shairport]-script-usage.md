@@ -24,7 +24,7 @@ You need to change/add these two lines
 
 `DAEMON_ARGS="--daemon --pidfile $PIDFILE --log $LOGFILE --meta-dir=$METADIR" #NOWPLAYINGTOLCD` <- Command line to add Metadata Output
 
-**3. Modify the do_start() method so that Shairport will clean up the lingering metadata info (song info and covers) and start monitoring metadata change**
+**3. Modify the do_start() method so that Shairport will clean up the lingering metadata info on startup (song info and covers) and start monitoring metadata change**
 
 you need to add this block of code
 
