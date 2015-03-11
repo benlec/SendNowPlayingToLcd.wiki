@@ -4,7 +4,11 @@ The changes made on this script are all marked with the **#NOWPLAYINGTOLCD** com
 
 Here are the modifications
 
-**1. AP_NAME=HifiBerry #NOWPLAYINGTOLCD**
+**1. Set Airplay Receiver Device Name (your Rpi) **
+
+You need to change this line
+
+`AP_NAME=HifiBerry #NOWPLAYINGTOLCD`
 
 This is where you'll setup the name of your raspberry Airplay receiver as you want it to appear when you want to send audio Stream to it.
 
@@ -12,4 +16,5 @@ It's the name you see here on your source device
 
 ![Airplay Receiver Device Select](http://i.kinja-img.com/gawker-media/image/upload/s--jgQsa6Xg--/c_fit,fl_progressive,q_80,w_320/18ixink5u53c1png.png)
 
-**1. AP_NAME=HifiBerry #NOWPLAYINGTOLCD**
+**2. AP_NAME=HifiBerry #NOWPLAYINGTOLCD**
+
