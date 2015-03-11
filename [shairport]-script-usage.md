@@ -24,4 +24,16 @@ You need to change/add these two lines
 
 `DAEMON_ARGS="--daemon --pidfile $PIDFILE --log $LOGFILE --meta-dir=$METADIR" #NOWPLAYINGTOLCD` <- Command line to add Metadata Output
 
+**3. Modify the do_start() method so that Shairport will clean up the lingering metadata info (song info and covers) and start monitoring metadata change.
+
+you need to add this block of code
+
+'# Delete Now_Playing File Contente on Shutdown
+truncate /home/pi/Airplay/shairport/metadata/now_playing --size 0 ##NOWPLAYINGTOLCD
+# Delete all Cover files too
+rm /home/pi/Airplay/shairport/metadata/*.jpg ##NOWPLAYINGTOLCD
+# Start monitoring metadata change and send info to LCD
+sudo python /home/pi/Airplay/shairport/metadata/checkmetachange.py #NOWPLAYINGTOLCD'
+
+
 
