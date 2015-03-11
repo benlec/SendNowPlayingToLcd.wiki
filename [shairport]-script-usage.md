@@ -19,7 +19,9 @@ It's the name you see here on your source device
 **2. Configure ShairPort Daemon to Output Metadata to a given directory**
 
 You need to change/add these two lines
+
 `METADIR=**/home/pi/Airplay/shairport/metadata** #NOWPLAYINGTOLCD`
+
 `DAEMON_ARGS="--daemon --pidfile $PIDFILE --log $LOGFILE **--meta-dir=$METADIR**" #NOWPLAYINGTOLCD`
 
 
