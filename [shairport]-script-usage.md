@@ -16,5 +16,10 @@ It's the name you see here on your source device
 
 ![Airplay Receiver Device Select](http://i.kinja-img.com/gawker-media/image/upload/s--jgQsa6Xg--/c_fit,fl_progressive,q_80,w_320/18ixink5u53c1png.png)
 
-**2. AP_NAME=HifiBerry #NOWPLAYINGTOLCD**
+**2. Configure ShairPort Daemon to Output Metadata to a given directory**
+
+You need to change/add these two lines
+`METADIR=**/home/pi/Airplay/shairport/metadata** #NOWPLAYINGTOLCD`
+`DAEMON_ARGS="--daemon --pidfile $PIDFILE --log $LOGFILE **--meta-dir=$METADIR**" #NOWPLAYINGTOLCD`
+
 
