@@ -4,8 +4,7 @@ The changes made on this script are all marked with the **#NOWPLAYINGTOLCD** com
 
 Here are the modifications
 
-**1. Set Airplay Receiver Device Name (your Rpi) **
-1. Set Airplay Receiver Device Name (your Rpi)
+**1. Set Airplay Receiver Device Name (your Rpi)**
 You need to change this line
 
 `AP_NAME=HifiBerry #NOWPLAYINGTOLCD`
